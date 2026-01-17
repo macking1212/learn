@@ -1,0 +1,118 @@
+p {
+    color: blue;
+    padding: 20px;
+    font-size: 19px;
+}
+
+[type="text"] {
+    border: 1px solid yellow;
+}
+ 
+
+.box {
+  width: 200px;
+  padding: 12px;
+   border: solid rgb(18, 20, 14);
+  margin: 30px;
+}
+
+
+.parent {
+  position: relative;
+  height: 200px;
+  border: 1px solid black;
+}
+
+.child {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+
+
+
+
+
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+
+
+.for {
+  display: grid;
+ grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
